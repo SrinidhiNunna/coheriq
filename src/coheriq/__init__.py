@@ -14,30 +14,38 @@
 
 from __future__ import annotations
 
-from .activation import enable_engine
-from .domain import AccelerationDomain
+from .activation import active_engine, available_engines, enable_engine
+from .domain import REFERENCE, AccelerationDomain, known_domains
 from .engine import AccelerationEngine
 from .exceptions import (
     CoheriqDomainError,
     CoheriqDomainNotFoundError,
+    CoheriqDomainWarning,
     CoheriqEngineError,
     CoheriqEngineInheritanceError,
     CoheriqEngineNotFoundError,
     CoheriqError,
     CoheriqLibraryError,
     CoheriqUserError,
+    CoheriqWarning,
 )
 
 __all__ = [
+    "REFERENCE",
     "AccelerationDomain",
     "AccelerationEngine",
     "CoheriqDomainError",
     "CoheriqDomainNotFoundError",
+    "CoheriqDomainWarning",
     "CoheriqEngineError",
     "CoheriqEngineInheritanceError",
     "CoheriqEngineNotFoundError",
     "CoheriqError",
     "CoheriqLibraryError",
     "CoheriqUserError",
+    "CoheriqWarning",
+    "active_engine",
+    "available_engines",
     "enable_engine",
+    "known_domains",
 ]
